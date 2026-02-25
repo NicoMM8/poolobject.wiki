@@ -38,11 +38,12 @@ Dado un código de ejemplo del patrón de diseño creacional *Pool Object*, se d
 
 
 ### 3.1. ¿Se ha realizado trabajo en equipo?
-
+Se ha trabajado en equipo de manera coordinada, de tal forma que cada integrante asumió responsabilidades y tareas pero siempre trabajando todo el grupo a la vez para una correcta coordinación grupal. Además, se utilizaron herramientas colaborativas para sincronizar el trabajo, revisar cambios, resolver conflictos y mantener una comunicación fluida si algún integrante tenía que trabajar en otro horario.
 
 
 ### 3.2. ¿Tiene calidad el conjunto de pruebas disponibles?
-
+El conjunto de pruebas presenta un nivel de calidad adecuado ya que cubre los casos principales y contempla tanto situaciones habituales como algunas excpciones relevantes. Las pruebas se han diseñado para verificar el correcto funcionamiento de las funciones implementadas y garantizar que el sistema responde como se espera.
 
 
 ### 3.3. ¿Cuál es el esfuerzo invertido en realizar la actividad?
+El esfuerzo invertido ha sido significativo ya que la actividad requirió en un principio la organización y coordinación del grupo que al ser 4 es más complicado de lo que estamos acostumbrados y cada miembro le dedicó además tiempo a su parte individual. 
