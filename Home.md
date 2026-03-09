@@ -1,5 +1,4 @@
-# Informe de Práctica 2: Caracterización y evaluación de herramientas de medición 
-estática de calidad del código (DevopsQA)
+# Informe de Práctica 2: Caracterización y evaluación de herramientas de medición estática de calidad del código (DevopsQA)
 
 **Asignatura:** Diseño Avanzado de Sistemas Software
 
