@@ -1,4 +1,5 @@
-# Informe de Prácticas: Medición de Entidades de Producto y Proceso Software
+# Informe de Práctica 2: Caracterización y evaluación de herramientas de medición 
+estática de calidad del código (DevopsQA)
 
 **Asignatura:** Diseño Avanzado de Sistemas Software
 
@@ -22,28 +23,21 @@ Alejandro Navas García(ang1007@alu.ubu.es)
 
 ## 1. Objetivos de la Práctica
 
-El objetivo principal de esta práctica es aprender a extraer métricas tanto del código que escribimos (el producto) como de nuestra forma de trabajar (el proceso). 
+El objetivo principal de esta práctica es conocer y evaluar diferentes aplicaciones software que ayuden en la administración del proceso de calidad continua mediante el análisis estático del código (QA). 
 
-Para lograrlo, vamos a desarrollar de forma colaborativa una batería de pruebas para *Pool Object*, analizando cómo va evolucionando la cobertura del código gracias al uso de un entorno de Integración Continua (CI).
-
+Para lograrlo, trabajaremos de forma colaborativa para:
+* Definir un conjunto de medidas bajo el estándar ISO/IEC 9126 (precursora de SQuaRE ISO/IEC 25000).
+* Evaluar y documentar el rendimiento de distintas herramientas QA aplicando las métricas definidas.
+* Seleccionar y justificar la mejor herramienta para un entorno de desarrollo Java.
 
 ## 2. Descripción del Caso de Estudio (Enunciado)
 
-Se simula un pequeño desarrollo de un producto software para realizar mediciones sobre él. El objetivo es establecer un caso de estudio dummy que sirva para caracterizar y evaluar tanto el producto desarrollado como el proceso colaborativo seguido. En concreto, el producto software es un código de test y el proceso es el análisis de la cobertura de pruebas en el tiempo.
+Esta actividad consiste en evaluar un conjunto de herramientas de análisis estático de código fuente (Codacy, Codebeat, Code Climate, SonarQube, etc.) aplicando un plan de calidad basado en métricas formales.
 
-**Descripción específica:**
-Dado un código de ejemplo del patrón de diseño creacional *Pool Object*, se debe crear una batería de pruebas tal que las coberturas de sus clases sean del 100%. La batería de pruebas JUnit está contenida en la clase `ReuseblePoolTest.java`.
+**Dinámica de evaluación:**
+Cada miembro del equipo analizará la documentación y el funcionamiento de una herramienta específica, aplicándola sobre nuestro repositorio común desarrollado en la práctica anterior (`poolobject`). Los resultados se pondrán en común en esta Wiki mediante una tabla comparativa y vídeos demostrativos (screencasts) de un máximo de 5 minutos, culminando en una conclusión grupal sobre la herramienta más óptima.
 
-## 3. Análisis y Métricas del Proceso de Desarrollo
-
-
-### 3.1. ¿Se ha realizado trabajo en equipo?
-Se ha trabajado en equipo de manera coordinada, de tal forma que cada integrante asumió responsabilidades y tareas pero siempre trabajando todo el grupo a la vez para una correcta coordinación grupal. Además, se utilizaron herramientas colaborativas para sincronizar el trabajo, revisar cambios, resolver conflictos y mantener una comunicación fluida si algún integrante tenía que trabajar en otro horario.
-
-
-### 3.2. ¿Tiene calidad el conjunto de pruebas disponibles?
-El conjunto de pruebas presenta un nivel de calidad adecuado ya que cubre los casos principales y contempla tanto situaciones habituales como algunas excpciones relevantes. Las pruebas se han diseñado para verificar el correcto funcionamiento de las funciones implementadas y garantizar que el sistema responde como se espera.
-
-
-### 3.3. ¿Cuál es el esfuerzo invertido en realizar la actividad?
-El esfuerzo invertido ha sido significativo ya que la actividad requirió en un principio la organización y coordinación del grupo que al ser 4 es más complicado de lo que estamos acostumbrados y cada miembro le dedicó además tiempo a su parte individual. 
+**Navegación del Informe:**
+* [Definición de Métricas (ISO 9126)](PG_C02_Definición_Métricas_ISO9126)
+* [Evaluación de Herramientas y Vídeos](PG_C02_Evaluación_herramientas)
+* [Conclusiones Finales](PG_C02_Conclusiones)
