@@ -7,12 +7,12 @@ En esta sección comparamos las herramientas analizadas.
 | Métrica / Característica | Codacy | DesigniteJava Action | DeepSource | SonarQube |
 | :--- | :--- | :--- | :--- | :--- |
 | **Lenguajes soportados** | []() | Java | Java, Go, Python, JS/TS, Ruby, PHP, Scala, Rust, C#, C/C++, Kotlin, Swift, Docker, Terraform, SQL… | Java, C++, Python, Go, Js ... |
-| **Integración repositorios** |  | GitHub (GitHub Actions) | GitHub  |  |
-| **Cloud / Independiente** |  | GitHub Action (Cl/CD) | Solo Cloud |  |
-| **Métricas que calcula** | | LOC, clases, métodos, architecture smells, design smells, implementation smells | Issues, Anti-patterns, Bug Risk, Security, Style, Performance, Duplicate code |  |
-| **Analiza Deuda Técnica** | Sí / No | Si | Sí  |  |
-| **Falsos positivos** | Sí / No | No | Sí |  |
-| **Licencia** | Comercial / Free | Comercial/Trial | Free para repos públicos |  |
+| **Integración repositorios** |  | GitHub (GitHub Actions) | GitHub  | GitHub, GitLab, Azure, DevOps |
+| **Cloud / Independiente** |  | GitHub Action (Cl/CD) | Solo Cloud | GitHub Action (Cl/CD) |
+| **Métricas que calcula** | | LOC, clases, métodos, architecture smells, design smells, implementation smells | Issues, Anti-patterns, Bug Risk, Security, Style, Performance, Duplicate code | Bugs, Vulnerabilidades, Cobertura, Duplicados, Complejidad, Duda |
+| **Analiza Deuda Técnica** | Sí / No | Si | Sí  | Si |
+| **Falsos positivos** | Sí / No | No | Sí | Si (permite marcarlos) |
+| **Licencia** | Comercial / Free | Comercial/Trial | Free para repos públicos | Gratis para repos publicos |
 
 ## 2. Enlaces en Vídeo
 
