@@ -4,7 +4,7 @@ En esta sección comparamos las herramientas analizadas.
 
 ## 1. Tabla Comparativa
 
-| Métrica / Característica | Codacy | Codebeat | Code Climate | SonarQube |
+| Métrica / Característica | Codacy | Codebeat | DeepSource | SonarQube |
 | :--- | :--- | :--- | :--- | :--- |
 | **Lenguajes soportados** | []() |  |  |  |
 | **Integración repositorios** |  |  |  |  |
