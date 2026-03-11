@@ -8,7 +8,7 @@ En esta sección comparamos las herramientas analizadas.
 | :--- | :--- | :--- | :--- | :--- |
 | **Lenguajes soportados** | []() | Java | Java, Go, Python, JS/TS, Ruby, PHP, Scala, Rust, C#, C/C++, Kotlin, Swift, Docker, Terraform, SQL… |  |
 | **Integración repositorios** |  | GitHub (GitHub Actions) | GitHub  |  |
-| **Cloud / Independiente** |  | GitHub Action (Cl/CD) |  |  |
+| **Cloud / Independiente** |  | GitHub Action (Cl/CD) | Solo Cloud |  |
 | **Métricas que calcula** | | LOC, clases, métodos, architecture smells, design smells, implementation smells | Issues, Anti-patterns, Bug Risk, Security, Style, Performance, Duplicate code |  |
 | **Analiza Deuda Técnica** | Sí / No | Si | Sí  |  |
 | **Falsos positivos** | Sí / No | No | Sí |  |
