@@ -19,3 +19,18 @@ Una de las mayores ventajas es cómo mide la deuda técnica. Te dice directament
 Por supuesto, no todo es perfecto. La parte más pesada ha sido la configuración inicial, ya que he tenido que modificar el pom.xml y pelearme un poco con los secretos de GitHub para que la conexión manual funcionara bien. También es verdad que los análisis hacen que el flujo de trabajo en GitHub Actions tarde un poco más en completarse cada vez que subo algo al repositorio.
 
 Al final SonarCloud me parece la herramienta más profesional. Mientras que otras opciones solo te dan un análisis estático por encima, esta me da datos reales sobre la seguridad y la robustez del código, dándome mucha más confianza a la hora de seguir desarrollando el proyecto.
+
+
+## Codacy
+Durante la evaluación de Codacy sobre nuestro repositorio `poolobject`, lo que más me ha sorprendido ha sido su tremenda facilidad de configuración. A diferencia de otras herramientas más pesadas, la integración con GitHub fue casi instantánea y no requirió modificar archivos de configuración complejos en el proyecto.
+
+En el análisis, Codacy le dió a nuestro código una calificación global de "B". Fue capaz de detectar 3 *issues* o problemas abiertos muy concretos y útiles. Por un lado, detectó problemas de diseño en el código original de Java, como el uso de la clase `Vector` (penalizando el rendimiento) y la falta de seguridad en hilos (*thread safety*) al implementar el patrón Singleton. Por otro lado, incluso analizó nuestro archivo `.yml` de GitHub Actions advirtiendo de una mejora de seguridad al importar dependencias.
+
+Una característica muy potente de Codacy es lo visual que resulta su panel central (*Dashboard*). Te permite ver de un vistazo el porcentaje de duplicidad del código, la complejidad y gestionar la Deuda Técnica indicándote la severidad de cada fallo. Además, te da total libertad para marcar alertas como falsos positivos e ignorarlas con un solo clic para mantener el panel limpio.
+
+En conclusión, Codacy me parece una opción fantástica si buscas una herramienta *Cloud* rápida, multipropósito (soporta más de 40 lenguajes) y con una curva de aprendizaje mínima. Aunque quizá para profundizar exclusivamente en Java a nivel hiper-técnico SonarQube sea más estándar, la interfaz amigable de Codacy y su rapidez de escaneo la hacen ideal para empezar a integrar calidad continua sin frustraciones.
+
+
+
+## Veredicto Final del Equipo
+Tras ver las cuatro herramientas evaluadas, **el equipo ha decidido elegir SonarQube** como la mejor opción global para un proyecto Java. Aunque Codacy destaca por su facilidad de uso y DesigniteJava por su análisis arquitectónico, SonarQube ofrece el equilibrio más robusto y profesional entre integración profunda (con JaCoCo y Maven), gestión detallada de la deuda técnica y control de métricas CI/CD en el ecosistema Java.
