@@ -14,3 +14,8 @@
 * **URL:** https://github.com/jacoco/jacoco
 * **Descripción de Proyecto:** JaCoCo es una herramienta open-source para Java que mide la cobertura de código, analizando qué líneas se ejecutan durante las pruebas para evaluar la calidad y fiabilidad del software. Se integra con Maven y Gradle para generar reportes técnicos de ejecución y complejidad
 * **Tamaño (NCLOC):** 43.988 líneas de código.
+
+### 4. AssertJ (Analizado por: Gaspar Campos)
+* **URL:** https://github.com/assertj/assertj
+* **Descripción de Proyecto:** AssertJ es una librería de código abierto en Java que proporciona una API fluida para la escritura de aserciones en pruebas unitarias. Su principal objetivo es mejorar la legibilidad y expresividad de los tests, permitiendo realizar verificaciones más claras y mantenibles en comparación con frameworks tradicionales. Se integra fácilmente con herramientas como JUnit o TestNG y forma parte del ecosistema de calidad del software. Al tratarse de un framework de testing amplio y modular, resulta adecuado para analizar métricas relacionadas con complejidad, cohesión y tamaño del código.
+* **Tamaño (NCLOC):** 227.784 líneas de código.
