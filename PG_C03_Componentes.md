@@ -3,7 +3,7 @@
 ### 1. Apache Ant (Analizado por: Nicolás Muñoz Miguel)
 * **URL:** https://github.com/apache/ant
 * **Descripción de Proyecto:** Apache Ant es una herramienta de automatización de construcción de software y despliegue basada en Java. Fue el estándar de la industria antes de la llegada de Maven, utilizando scripts XML para definir procesos. Al ser un proyecto maduro y masivo, es ideal para contrastar métricas de herencia y acoplamiento.
-* **Tamaño (NCLOC):** 135.289 líneas de código.
+* **Tamaño (NCLOC):** 147.458 líneas de código.
 
 ### 2. Apache Maven Surefire (Analizado por: Josué Granados Hernández)
 * **URL:** https://github.com/apache/maven-surefire
@@ -13,4 +13,4 @@
 ### 3. Jacoco (Analizado por: Alejandro Navas Garcia)
 * **URL:** https://github.com/jacoco/jacoco
 * **Descripción de Proyecto:** JaCoCo es una herramienta open-source para Java que mide la cobertura de código, analizando qué líneas se ejecutan durante las pruebas para evaluar la calidad y fiabilidad del software. Se integra con Maven y Gradle para generar reportes técnicos de ejecución y complejidad
-* **Tamaño (NCLOC):**  líneas de código.
+* **Tamaño (NCLOC):** 43.988 líneas de código.
