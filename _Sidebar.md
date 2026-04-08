@@ -1,12 +1,14 @@
 ### Menú de Navegación
 
+### Práctica 2: Inicio
+* [1. Definición de Métricas (ISO 9126)](PG_C02_Definición_Métricas_ISO9126)
+* [2. Evaluación de Herramientas](PG_C02_Evaluación_herramientas)
+* [3. Conclusiones](PG_C02_Conclusiones)
+
+
 ### Práctica 3: Métricas
 * [1. Componentes Analizados](https://github.com/NicoMM8/poolobject/wiki/PG_C03_Componentes)
 * [2. Análisis e Intervalos](https://github.com/NicoMM8/poolobject/wiki/PG_C03_Intervalos)
 * [3. Conclusiones y Reflexión](https://github.com/NicoMM8/poolobject/wiki/PG_C03_Conclusiones)
 
 
-### Práctica 2: Inicio
-* [1. Definición de Métricas (ISO 9126)](PG_C02_Definición_Métricas_ISO9126)
-* [2. Evaluación de Herramientas](PG_C02_Evaluación_herramientas)
-* [3. Conclusiones](PG_C02_Conclusiones)
