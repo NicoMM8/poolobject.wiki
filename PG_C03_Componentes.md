@@ -1,3 +1,8 @@
+## Ecosistema CI/CD y Calidad de Software
+Para esta práctica, nuestro grupo ha acordado seleccionar como área temática las Herramientas de Construcción, Testing y Análisis de Cobertura en Java (Ecosistema CI/CD).
+
+Hemos elegido este nicho porque son herramientas fundamentales en el ciclo de vida del desarrollo moderno de software. Analizar proyectos como Ant (construcción), Surefire (ejecución de tests), JaCoCo (cobertura) y AssertJ (aserciones) nos permite comparar métricas en proyectos que, aunque tienen propósitos distintos, trabajan juntos en los pipelines de integración continua de cualquier empresa.
+
 ## Proyectos Analizados
 
 ### 1. Apache Ant (Analizado por: Nicolás Muñoz Miguel)
