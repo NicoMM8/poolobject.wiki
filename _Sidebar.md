@@ -12,7 +12,6 @@
 * [3. Conclusiones y Reflexión](https://github.com/NicoMM8/poolobject/wiki/PG_C03_Conclusiones)
 
 ***
-***
 ### Práctica 4: Evaluación de la facilidad de mantenimiento. Identificación de defectos de código.
 * [1. Entidades con defectos](https://github.com/NicoMM8/poolobject/wiki/PG_C04_Entidades-con-defecto)
 * [2. Validación Humana y Objetiva](https://github.com/NicoMM8/poolobject/wiki/PG_C04_Validacion_Humana)
