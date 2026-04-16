@@ -1,3 +1,21 @@
+# PG_C04_Entidades con defecto
+
+## 1. Selección y Justificación del Proyecto
+
+Para esta práctica hemos decidido analizar el proyecto **JaCoCo** (Java Code Coverage). 
+
+En un principio nuestra intención era trabajar con **Apache Ant**. Sin embargo, nos topamos con un bloqueo técnico: al intentar procesarlo con InCode, nos dimos cuenta de que el repositorio rondaba las 290.000 líneas de código. La versión gratuita de la herramienta (sin licencia comercial) no era capaz de analizar un volumen tan grande correctamente.
+
+Ante esta limitación, decidimos pivotar hacia JaCoCo. Ya teníamos experiencia con este proyecto porque fue una de nuestras elecciones en la práctica anterior (análisis de medidas), así que sabíamos de antemano que su tamaño era inferior a las 100.000 líneas de código. Esto lo hacía perfecto para sortear la restricción de la licencia gratuita de InCode y poder extraer los datos sin problemas.
+
+Además de solucionar este impedimento técnico, JaCoCo sigue cumpliendo con todos los criterios exigidos en el enunciado:
+* **Lenguaje y Disponibilidad:** Es código 100% Java alojado en GitHub y cuenta con licencia OpenSource (EPL), permitiendo su estudio sin restricciones legales.
+* **Madurez y Relevancia:** Es el estándar actual de la industria para medir la cobertura en Java, siendo un proyecto muy estable e integrado de forma nativa en entornos como Maven, Gradle o SonarQube.
+
+---
+
+## 2. Resultados de Detección
+
 En este apartado se presentan un conjunto de entidades de código con defectos identificadas. 
 Para la identificación de defectos se utilizan herramientas específicas (InCode y PMD), herramientas de medición y valores umbrales (SourceMeter y RefactorIT) e inspecciones de código manual.
 
@@ -15,136 +33,13 @@ C5: Conjunto de métricas e intervalos utilizados para su identificación si exi
 
 C6: Otras consultas aplicadas para la detección.
 
-### Paquetes con defectos
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-                         
-### Clases con defectos
 
 
-*Defectos dentro de clases- Medibles*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-*Defectos dentro de clases- Complejidad innecesaria*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-*Defectos dentro de clases -  Duplicación*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-*Defectos dentro de clases -  Lógica condicional*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases - Datos*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases – Herencia*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases – Responsabilidad*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases- Adecuación al cambio*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases- Biblioteca de clases*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-### Métodos con defectos
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1: Nombre del defecto (Categoría) | C2: Tipo | C3: Nombre cualificado de la entidad | C4: Rango de líneas y Enlace | C5: Métricas e Intervalos | C6: Consultas / Herramienta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ** |  | `` |  |  |  |
+| ** |  | `` |  |  |  |
+| ** |  | `` |  |  |  |
+| ** |  | ** | ** |  |  |
+| ** | ** | ** | ** | ** | ** |
+| ** | ** | ** | ** | ** | ** |
