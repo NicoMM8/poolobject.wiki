@@ -39,7 +39,7 @@ C6: Otras consultas aplicadas para la detección.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | *Message Chains* | Método | `org.jacoco.core.test.validation.SourceTest.line_should_provide_corresponding_coverage()` | L101-120.[Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core.test/src/org/jacoco/core/test/validation/SourceTest.java#L101-L120)| Outgoing intensity: strong. Call external accessors: several. Code length: long. | Detectado con InCode |
 | *Data Class* | Clase | `org.jacoco.core.internal.analysis.ClassCoverageImpl` | L14-160. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/internal/analysis/ClassCoverageImpl.java) | Accessor methods: many. Cohesion: weak. Incoming intensity: strong. | Detectado con InCode |
-| ** |  | `` |  |  |  |
+| *Long Method* | Método | `org.jacoco.core.internal.instr.MethodInstrumenter.getInverted()` | L73-110. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/internal/instr/MethodInstrumenter.java#L73-L110) | Cyclomatic complexity: high. Switch statement with multiple branches. Control flow: complex. | Detectado con PMD |
 | ** |  | ** | ** |  |  |
 | ** | ** | ** | ** | ** | ** |
 | ** | ** | ** | ** | ** | ** |
