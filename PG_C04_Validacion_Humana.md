@@ -18,7 +18,7 @@ La herramienta inCode marcó esta clase en la categoría de "Data Class". Lo que
 
 He revisado el código fuente manualmente, y se puede ver que InCode ha acertado. La clase actúa como un mero contenedor de información para almacenar los datos de la cobertura (identificador de la clase, nombre, firmas, interfaces implementadas). Su código es una lista de atributos privados con sus respectivos *getters* y *setters*. No tiene lógica de negocio o comportamiento complejo propio. Y esto rompe el principio de encapsulación, convirtiéndolo en un verdadero positivo, aunque en Java sea común usar este tipo de estructuras como DTOs (Data Transfer Objects).
 
-### 3. Long Method en `getInverted`
+### 3. Long Method en `getInverted()`
 **Veredicto: Verdadero Positivo**
 
 Durante el análisis con PMD se detectó una advertencia de complejidad ciclomática en el método `getInverted()` de la clase `MethodInstrumenter`. Esta alerta indica que el método presenta múltiples caminos de ejecución debido al uso de una estructura `switch` con numerosos casos.
