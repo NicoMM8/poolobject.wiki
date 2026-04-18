@@ -42,7 +42,7 @@ C6: Otras consultas aplicadas para la detección.
 | *Long Method* | Método | `org.jacoco.core.internal.instr.MethodInstrumenter.getInverted()` | L73-109. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/internal/instr/MethodInstrumenter.java#L73-L110) | Cyclomatic complexity: high. Switch statement with multiple branches. Control flow: complex. | Detectado con PMD |
 | *Inappropriate Intimacy* | Método | `org.jacoco.core.runtime.RuntimeData.equals()` | L161-166. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/runtime/RuntimeData.java#L161-L166) | Equals overridden without hashCode. Contract consistency: broken. | Detectado con PMD |
 | *Switch Statements* | Método | `org.jacoco.core.internal.flow.LabelInfo.isSuccessor()` | L106-109. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/internal/flow/LabelInfo.java#L106-L109) | Conditional logic: simple but repeated. Use of ternary operator. Control flow: fragmented. | Detectado con PMD |
-| Feature Envy | Método | org.jacoco.core.internal.analysis.MethodCoverageImplTest.testApplyFragment() | L146-165 | ** | ** |
+| Feature Envy | Método | org.jacoco.core.internal.analysis.MethodCoverageImplTest.testApplyFragment() | L146-165 . [Ver código en GitHub] (https://github.com/jacoco/jacoco/blob/master/org.jacoco.core.test/src/org/jacoco/core/internal/analysis/MethodCoverageImplTest.java#L146-165)| ** | ** |
 | ** | ** | ** | ** | ** | ** |
 | ** | ** | ** | ** | ** | ** |
 | ** | ** | ** | ** | ** | ** |
