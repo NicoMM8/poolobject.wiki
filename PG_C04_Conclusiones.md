@@ -28,3 +28,19 @@ No, no todos los defectos pueden localizarse exclusivamente mediante métricas n
 
 
 ### 5. Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
+
+Fortalezas:
+
+PMD es muy bueno encontrando métodos que son demasiado complicados o enrevesados. Gracias a que mide la "Complejidad Ciclomática"
+
+Tiene una función específica (CPD) que es genial para encontrar trozos de código repetidos en todo el proyecto, algo que a mano sería imposible de ver.
+
+Lo mejor es que no solo te dice que algo está mal, sino que te da el número exacto (ej. "este método tiene 15 líneas de más")
+
+Debilidades:
+
+A veces es un poco pesado porque salta por cosas de estilo que no son fallos de verdad. Por ejemplo, en RuntimeData nos daba avisos por el tamaño de los comentarios, cuando en realidad esos comentarios eran necesarios para entender el código.
+
+Como nos pasó al principio, el menú de "Check Code" no siempre sale a la primera y puede ser un poco frustrante configurar el plugin en Eclipse hasta que consigues que funcione.
+
+A diferencia de InCode, PMD se fija mucho en fallos sueltos dentro de un método, pero le cuesta más ver problemas de diseño más generales que afectan a cómo se relacionan las clases entre sí.
