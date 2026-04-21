@@ -21,6 +21,8 @@ En conclusión, ayudan a localizar defectos pero deben combinarse con análisis 
 
 ### 3. ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
+No, no todos los defectos pueden localizarse exclusivamente mediante métricas numéricas. Existen defectos de naturaleza semántica o lógica que requieren entender la intención del programador o el contrato entre clases, algo que una métrica cuantitativa no siempre captura.
+
 
 ### 4. Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
