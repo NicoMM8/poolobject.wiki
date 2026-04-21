@@ -26,6 +26,21 @@ No, no todos los defectos pueden localizarse exclusivamente mediante métricas n
 
 ### 4. Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
+*Fortalezas que le hemos visto:*
+
+A diferencia de otras herramientas que solo se dedican a contar líneas o mirar sintaxis, InCode comprende de verdad cómo se relacionan las clases entre sí (acoplamiento, herencia...). Por eso es tan bueno sacando defectos de diseño puro basados en el catálogo de Martin Fowler, como el Feature Envy o las Data Class.
+
+No se queda en la complejidad de siempre. Utiliza métricas más profundas (como ATFD o CPFD) que vienen genial para justificar técnicamente por qué un diseño es pobre.
+
+Su interfaz agrupa directamente los fallos por tipo de defecto de diseño. Esto nos ha ahorrado bastante tiempo a la hora de buscar y clasificar.
+
+*Debilidades que nos hemos encontrado:*
+
+El mayor problema de la práctica ha sido que se vuelve loco con los tests. InCode evalúa los tests unitarios con las mismas reglas estrictas que el código de producción. Por eso nos sacó tantos falsos positivos en los métodos de prueba (los que llevan test o should). En un test es normalísimo encadenar llamadas o usar datos de clases externas para comprobar cosas, pero la herramienta te lo marca automáticamente como Message Chains o Feature Envy.
+
+Al ser tan cuadriculada con las reglas y no dejar excluir los paquetes de pruebas fácilmente, te obliga a ir revisando a mano casi todo lo que saca para descartar las falsas alarmas.
+
+PMD es comodísimo porque lo metes como plugin en Eclipse y te avisa al vuelo mientras programas. InCode requiere una ejecución independiente y es algo más pesado de configurar y usar en el día a día.
 
 ### 5. Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
