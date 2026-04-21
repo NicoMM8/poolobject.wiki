@@ -43,6 +43,6 @@ C6: Otras consultas aplicadas para la detección.
 | *Inappropriate Intimacy* | Método | `org.jacoco.core.runtime.RuntimeData.equals()` | L161-166. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/runtime/RuntimeData.java#L161-L166) | Equals overridden without hashCode. Contract consistency: broken. | Detectado con PMD |
 | *Switch Statements* | Método | `org.jacoco.core.internal.flow.LabelInfo.isSuccessor()` | L106-109. [Ver código en GitHub](https://github.com/jacoco/jacoco/blob/master/org.jacoco.core/src/org/jacoco/core/internal/flow/LabelInfo.java#L106-L109) | Conditional logic: simple but repeated. Use of ternary operator. Control flow: fragmented. | Detectado con PMD |
 | Feature Envy | Método | org.jacoco.core.internal.analysis.MethodCoverageImplTest.testApplyFragment() | L146-165 . [Ver código en GitHub] (https://github.com/jacoco/jacoco/blob/master/org.jacoco.core.test/src/org/jacoco/core/internal/analysis/MethodCoverageImplTest.java#L146-165)| ATFD (Access To Foreign Data): 7. CPFD (Capsules Providing Foreign Data): 2. OCIO (Outgoing Coupling Intensity): 6 ALD (Access to Local Data): 0 LOC (Lines of Code): 24| Detectado con InCode|
-| ** | ** | ** | ** | ** | ** |
+| *Refused Bequest* | Clase | `org.jacoco.core.runtime.RuntimeData` | L161 | N/A | PMD:OverrideBothEqualsAndHashcode |
 | ** | ** | ** | ** | ** | ** |
 | ** | ** | ** | ** | ** | ** |
